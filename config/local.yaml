@@ -1,0 +1,14 @@
+env: dev
+
+http_server:
+  address: ":8080"
+  read_timeout: 5s
+  write_timeout: 10s
+  idle_timeout: 120s
+  shutdown_timeout: 10s
+
+database:
+  dsn: "postgres://postgres:postgres@localhost:5432/student_service?sslmode=disable"
+  max_open_conns: 25
+  max_idle_conns: 25
+  conn_max_lifetime: 30m
